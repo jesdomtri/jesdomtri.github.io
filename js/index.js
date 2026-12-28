@@ -15,7 +15,7 @@ document.addEventListener("DOMContentLoaded", function () {
   }, observerOptions);
 
   const elementsToAnimate = document.querySelectorAll(
-    "section h2, section p, .trabajo"
+    "section h2, section p, .trabajo, .categoria"
   );
 
   elementsToAnimate.forEach((el) => {
