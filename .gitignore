@@ -1,6 +1,7 @@
 # Tooling local (no versionar)
 .atl/
 .serena/
+.openchamber/
 
 # LaTeX: artefactos de compilación
 *.aux
